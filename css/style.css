@@ -1,5 +1,7 @@
 /* Appartement Viola — Website */
 
+/* Schrift: Systemschriften des Geräts – keine Verbindung zu Google */
+
 :root {
   --ink: #1c1c1a;
   --paper: #ffffff;
@@ -18,7 +20,7 @@ html { scroll-behavior: smooth; }
 html, body { overflow-x: hidden; }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   background: var(--paper);
   color: var(--ink);
   line-height: 1.65;
@@ -180,6 +182,17 @@ header {
 .btn-outline:hover { background: var(--ink); color: #fff; }
 
 .hero-image { overflow: hidden; border: 1px solid var(--line); align-self: start; }
+
+/* Handy: Foto zuerst zeigen */
+@media (max-width: 899px) {
+  .hero { padding-top: 24px; }
+  .hero-image { order: -1; margin-bottom: 32px; }
+}
+
+/* Kontakt im Buchungsbereich */
+.contact-note { margin-top: 28px; font-size: 0.95rem; color: var(--muted); }
+.contact-note a { color: var(--ink); text-decoration: underline; font-weight: 500; }
+footer address a { color: #cfcac2; }
 
 .hero-facts {
   display: flex;
